@@ -2,6 +2,8 @@ from registrar import registrar
 from buscar import buscar
 from ordenar import listar_ordenado
 
+import utils.transport
+import utils.session
 def mostrar_menu():
     print("\n1. Registrar guía")
     print("2. Buscar guía")
