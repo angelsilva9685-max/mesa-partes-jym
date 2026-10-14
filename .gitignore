@@ -10,7 +10,8 @@ env/
 guias.txt
 
 # IDE / sistema
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
