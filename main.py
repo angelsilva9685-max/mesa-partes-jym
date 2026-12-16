@@ -3,8 +3,6 @@ from registrar import registrar
 from buscar import buscar
 from ordenar import listar_ordenado
 
-import utils.transport
-import utils.session
 # Esta función sirve únicamente para imprimir en pantalla las opciones del menú
 def mostrar_menu():
     print("\n1. Registrar guía")
